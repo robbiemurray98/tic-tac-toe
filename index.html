@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Smooch+Sans:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script2.js"></script>
+</head>
+<body>
+    <div id="title-container">
+       <div id="reset-button-container"><button id="reset-button" class="display-none">Reset</button></div>
+
+       <p id = 'title' class="dark-blue">Tic-Tac-Toe</p>
+        <div id="scoreboard-container">
+            <div>
+                <div id="scoreboard-name-one" class="dark-blue"></div>
+                <div id="player-one-score"></div>
+            </div>
+            <div>   
+                <div id="scoreboard-name-two" class="dark-blue"></div>
+                <div id="player-two-score"></div>
+            </div>
+        </div>
+        <p class="input-container">
+        
+            <legend>First Player(X)</legend>
+            <input id="first-name-input" type="text">
+            <legend>Second Player(O)</legend>
+            <input id="second-name-input" type="text">
+        </p>
+        <p id="submit-container">
+            <button id="name-submit" type="submit">Start Game</button>
+        </p>
+
+    </div>
+    <div id="main-container">
+         
+        <div id="container">
+        </div>
+    </div>
+
+    
+</body>
+</html>
